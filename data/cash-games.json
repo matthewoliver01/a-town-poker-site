@@ -1382,5 +1382,94 @@
         "amountAtEnd": 61.2
       }
     ]
+  },
+  {
+    "id": "cash-game-2026-11-18",
+    "slug": "cash-game-2026-11-18",
+    "title": "Wednesday 11/18/26",
+    "date": "2026-11-18",
+    "host": "Luke K.",
+    "status": "completed",
+    "startTime": "20:00",
+    "initialBuyIn": 20,
+    "players": [
+      {
+        "name": "Adam B.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Sofia M.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 14.2
+      },
+      {
+        "name": "Nate F.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Luke K.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 84.5
+      },
+      {
+        "name": "Justin A.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 41.3
+      }
+    ]
+  },
+  {
+    "id": "cash-game-2026-11-21",
+    "slug": "cash-game-2026-11-21",
+    "title": "Saturday 11/21/26",
+    "date": "2026-11-21",
+    "host": "Nate F.",
+    "status": "completed",
+    "startTime": "20:00",
+    "initialBuyIn": 20,
+    "players": [
+      {
+        "name": "Luke K.",
+        "amountBuyIn": 60,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Ben H.",
+        "amountBuyIn": 80,
+        "amountAtEnd": 0.8
+      },
+      {
+        "name": "Nate F.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 73
+      },
+      {
+        "name": "Sofia M.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 12
+      },
+      {
+        "name": "Adam B.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Matt O.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Justin A.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 70
+      },
+      {
+        "name": "Noah S.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 124.2
+      }
+    ]
   }
 ]
