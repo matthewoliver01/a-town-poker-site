@@ -63,13 +63,13 @@ export function HomeGallery({ items }: { items: HomeGalleryItem[] }) {
 
   return (
     <div
-      className="w-full max-w-sm overflow-hidden rounded-2xl border bg-card shadow-sm"
+      className="flex h-full w-full flex-col overflow-hidden rounded-2xl border bg-card shadow-sm"
       onMouseEnter={() => setInteractionPaused(true)}
       onMouseLeave={() => setInteractionPaused(false)}
       onFocusCapture={() => setInteractionPaused(true)}
       onBlurCapture={() => setInteractionPaused(false)}
     >
-      <div className="relative aspect-[4/3] bg-muted">
+      <div className="relative aspect-[4/3] flex-1 bg-muted">
         {activeItem.href ? (
           <Link href={activeItem.href} className="block h-full">
             {image}

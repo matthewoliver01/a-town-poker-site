@@ -18,6 +18,8 @@ import tournamentsJson from "@/data/tournaments.json";
 import { CashGameCard, TournamentCard } from "@/components/event-cards";
 import { HomeAnnouncements } from "@/components/home-announcements";
 import { HomeGallery } from "@/components/home-gallery";
+import { LeaderboardRace } from "@/components/leaderboard-race";
+import { buildRaceHistory } from "@/lib/leaderboard-race";
 import { SectionHeading } from "@/components/section-heading";
 import { Card } from "@/components/ui/card";
 import {
@@ -489,6 +491,17 @@ export default function Home() {
         </h1>
       </header>
 
+      <div className="mt-8 grid items-stretch gap-5 lg:grid-cols-2">
+        {galleryItems.length > 0 ? (
+          <section aria-label="Photos" className="min-w-0">
+            <HomeGallery items={galleryItems} />
+          </section>
+        ) : null}
+        <div className="min-w-0 lg:col-start-2">
+          <LeaderboardRace frames={buildRaceHistory(cashGames, []).cash.frames} />
+        </div>
+      </div>
+
       {upcoming ? (
         <section className="mt-10">
           <SectionHeading
@@ -508,20 +521,6 @@ export default function Home() {
                   : undefined
               }
             />
-          </div>
-        </section>
-      ) : null}
-
-      {galleryItems.length > 0 ? (
-        <section className="mt-14" aria-labelledby="photos-heading">
-          <h2
-            id="photos-heading"
-            className="mb-6 text-2xl font-semibold tracking-[-0.03em] sm:text-3xl"
-          >
-            Photos
-          </h2>
-          <div className="max-w-sm">
-            <HomeGallery items={galleryItems} />
           </div>
         </section>
       ) : null}
