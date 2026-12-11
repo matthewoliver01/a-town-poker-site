@@ -1471,5 +1471,62 @@
         "amountAtEnd": 124.2
       }
     ]
+  },
+  {
+    "id": "cash-game-2026-12-09",
+    "slug": "cash-game-2026-12-09",
+    "title": "Wednesday 12/9/26",
+    "date": "2026-12-09",
+    "host": "Matt O.",
+    "status": "completed",
+    "startTime": "20:00",
+    "initialBuyIn": 20,
+    "players": [
+      {
+        "name": "Matt O.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 39.75
+      },
+      {
+        "name": "Luke K.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 11
+      },
+      {
+        "name": "Adam B.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Tony P.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 67.5
+      },
+      {
+        "name": "Liam M.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 23
+      },
+      {
+        "name": "Justin A.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Sofia M.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 12.75
+      },
+      {
+        "name": "Nate F.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 13.5
+      },
+      {
+        "name": "Noah S.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 27.5
+      }
+    ]
   }
 ]
