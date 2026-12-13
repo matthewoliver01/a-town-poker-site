@@ -1536,6 +1536,7 @@
     "date": "2026-12-12",
     "host": "Nate F.",
     "status": "completed",
+    "startTime": "20:00",
     "initialBuyIn": 20,
     "players": [
       {
