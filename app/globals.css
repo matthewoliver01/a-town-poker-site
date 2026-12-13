@@ -89,6 +89,30 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
+.cash-history-line {
+  transition: stroke-width 180ms ease;
+}
+
+.cash-history-line-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  animation: cash-history-draw 1.65s cubic-bezier(0.25, 0.5, 0.3, 1) both;
+}
+
+.cash-history-end {
+  animation: cash-history-appear 280ms ease both;
+}
+
+@keyframes cash-history-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes cash-history-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 .page-shell {
   width: min(100% - 2rem, 76rem);
   margin-inline: auto;
@@ -101,6 +125,9 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .cash-history-line-draw, .cash-history-end {
+    animation: none !important;
+  }
   *,
   *::before,
   *::after {

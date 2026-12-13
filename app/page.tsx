@@ -18,6 +18,8 @@ import tournamentsJson from "@/data/tournaments.json";
 import { CashGameCard, TournamentCard } from "@/components/event-cards";
 import { HomeAnnouncements } from "@/components/home-announcements";
 import { HomeGallery } from "@/components/home-gallery";
+import { CashStandingsHistoryChart } from "@/components/cash-standings-history";
+import { buildCashStandingsHistory } from "@/lib/cash-standings-history";
 import { SectionHeading } from "@/components/section-heading";
 import { Card } from "@/components/ui/card";
 import {
@@ -482,12 +484,8 @@ export default function Home() {
   ];
 
   return (
-    <div className="page-shell py-10 sm:py-14">
-      <header>
-        <h1 className="text-4xl font-semibold tracking-[-0.045em] text-foreground sm:text-5xl">
-          A-Town Poker
-        </h1>
-      </header>
+    <div className="page-shell pb-10 pt-6 sm:pb-14 sm:pt-8">
+      <CashStandingsHistoryChart history={buildCashStandingsHistory(cashGames)} />
 
       {upcoming ? (
         <section className="mt-10">

@@ -234,14 +234,17 @@ test("server-renders the A-Town Poker home page with generated event data", asyn
 
   const html = await response.text();
   assert.match(html, /<title>A-Town Poker(?: · A-Town Poker)?<\/title>/i);
-  assert.match(html, /<h1[^>]*>A-Town Poker<\/h1>/i);
+  assert.match(html, /<h1[^>]*>Standings<\/h1>/i);
+  assert.match(html, /aria-label="Cumulative cash-game net profit over time for the visible ranked players"/i);
   assert.match(html, /Last updated/i);
   assert.ok(html.includes(formatUpdatedAt(siteMetadata.lastUpdated)));
   assert.doesNotMatch(html, /The ledger behind|Good hands|Better stories/i);
   assert.doesNotMatch(html, /<footer\b/i);
   assert.ok(html.includes(latestCompletedTournament.title));
   assert.ok(html.includes(latestCompletedCashGame.title));
-  assert.match(html, /Upcoming tournament/i);
+  if (tournaments.some((event) => event.status === "upcoming")) {
+    assert.match(html, /Upcoming tournament/i);
+  }
   assert.match(html, /Cash specialist/i);
   assert.match(textContent(html), /Min\. \d+ games? to qualify/i);
   assert.match(html, /Tournament king/i);
