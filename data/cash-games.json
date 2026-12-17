@@ -1570,5 +1570,52 @@
         "amountAtEnd": 63.5
       }
     ]
+  },
+  {
+    "id": "cash-game-2026-12-16",
+    "slug": "cash-game-2026-12-16",
+    "title": "Wednesday 12/16/26",
+    "date": "2026-12-16",
+    "host": "Matt O.",
+    "status": "completed",
+    "startTime": "20:00",
+    "initialBuyIn": 20,
+    "players": [
+      {
+        "name": "Liam M.",
+        "amountBuyIn": 39.25,
+        "amountAtEnd": 25
+      },
+      {
+        "name": "Nate F.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 26.75
+      },
+      {
+        "name": "Matt O.",
+        "amountBuyIn": 20.75,
+        "amountAtEnd": 51.25
+      },
+      {
+        "name": "Luke K.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 44.75
+      },
+      {
+        "name": "Justin A.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Noah S.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 12.75
+      },
+      {
+        "name": "Tony P.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 39.5
+      }
+    ]
   }
 ]
