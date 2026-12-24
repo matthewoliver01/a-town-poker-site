@@ -1664,5 +1664,62 @@
         "amountAtEnd": 27.7
       }
     ]
+  },
+  {
+    "id": "cash-game-2026-12-23",
+    "slug": "cash-game-2026-12-23",
+    "title": "Wednesday 12/23/26",
+    "date": "2026-12-23",
+    "host": "Matt O.",
+    "status": "completed",
+    "startTime": "20:00",
+    "initialBuyIn": 20,
+    "players": [
+      {
+        "name": "Adam B.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 75
+      },
+      {
+        "name": "Sofia M.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 73
+      },
+      {
+        "name": "Renny O.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Artie O.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 33.25
+      },
+      {
+        "name": "Eva O.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Vinny O.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 0
+      },
+      {
+        "name": "Matt O.",
+        "amountBuyIn": 40,
+        "amountAtEnd": 25.75
+      },
+      {
+        "name": "Tony P.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 21.5
+      },
+      {
+        "name": "Liam M.",
+        "amountBuyIn": 20,
+        "amountAtEnd": 31.5
+      }
+    ]
   }
 ]
